@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devesh Nagar — Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Devesh Nagar — 2nd Year Engineering Student at Manav Rachna University. Explore my skills, projects, and hackathon experiences.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ═══ HEADER ═══ -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">DN.</a>
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="hackathons.html">Hackathons</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ═══ MAIN ═══ -->
+    <main>
+        <section class="hero">
+            <!-- Floating orbs -->
+            <div class="hero-orb hero-orb--1"></div>
+            <div class="hero-orb hero-orb--2"></div>
+            <div class="hero-orb hero-orb--3"></div>
+
+            <p class="hero-eyebrow">👋 Welcome to my portfolio</p>
+
+            <h1>
+                I'm <span class="text-gradient">Devesh Nagar</span>,<br>
+                a <span class="typing-text"
+                    data-words='["Developer.","Problem Solver.","Student.","Creator."]'></span><span
+                    style="color: var(--accent-blue); animation: blink 1s steps(2) infinite;">|</span>
+            </h1>
+
+            <p class="hero-description">
+                2nd Year Engineering student at <strong>Manav Rachna University</strong>, passionate about building
+                impactful software solutions and solving real-world problems through code.
+            </p>
+
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <div class="number">4+</div>
+                    <div class="label">Projects</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="number">2</div>
+                    <div class="label">Hackathons</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="number">4</div>
+                    <div class="label">Languages</div>
+                </div>
+            </div>
+
+            <div class="hero-cta">
+                <a href="projects.html" class="btn btn-primary">Explore Projects →</a>
+                <a href="skills.html" class="btn btn-outline">View Skills</a>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="reveal" style="margin-top: 2rem;">
+            <div class="section-label">Education</div>
+            <h2>My Academic Journey</h2>
+
+            <div class="education-grid stagger-children">
+                <div class="edu-card">
+                    <div class="edu-icon">🎓</div>
+                    <div>
+                        <h3>Manav Rachna University</h3>
+                        <p>B.Tech — Currently in 2nd Year</p>
+                        <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 4px;">2024 – Present</p>
+                    </div>
+                </div>
+                <div class="edu-card">
+                    <div class="edu-icon">🏫</div>
+                    <div>
+                        <h3>The Modern School, Faridabad</h3>
+                        <p>Completed Schooling</p>
+                        <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 4px;">Graduated</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ═══ FOOTER ═══ -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-line"></div>
+            <p>Designed & built by Devesh Nagar &middot; &copy; 2026</p>
+        </div>
+    </footer>
+
+    <!-- Blink cursor keyframe (inline, tiny) -->
+    <style>
+        @keyframes blink {
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0;
+            }
+        }
+    </style>
+    <script src="script.js"></script>
+</body>
+
+</html>
